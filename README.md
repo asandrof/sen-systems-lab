@@ -14,9 +14,9 @@ O propósito não é apenas construir software, mas também **aprender como os s
 
 ## Lançamento do Projeto
 
-**Lançamento oficial: 07 de dezembro de 2026**
+**Lançamento oficial: 04 de janeiro de 2027**
 
-O **SEN Systems Lab** será oficialmente lançado em **07 de dezembro de 2026** como uma iniciativa de longo prazo do ecossistema Systems Engineering Notes.
+O **SEN Systems Lab** será oficialmente lançado em **04 de janeiro de 2027** como uma iniciativa de longo prazo do ecossistema Systems Engineering Notes.
 
 Sua fundação é uma plataforma de engenharia estruturada para evoluir progressivamente por meio de Módulos e Labs.
 
